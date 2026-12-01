@@ -1,72 +1,75 @@
 # advent of code
 
-this repo is where i track my advent of code progress starting from 2025. the goal is to get better at problem solving and learn new languages while having fun with these puzzles.
+this repo is where i track my advent of code progress. the goal is to get better at problem solving and get really fluent in my two main languages, python and go, while having fun with these puzzles.
 
 ## project structure
 
 ```
-AOC/
+aoc/
 ├── 2024/
 │   └── day{n}/
 ├── 2025/
+│   └── day{n}/
+│       └── py/
+├── 2026/
 │   └── day{n}/
 │       ├── py/
 │       │   ├── part1.py
 │       │   ├── part2.py
 │       │   └── config.py
+│       ├── go/
+│       │   ├── part1/main.go
+│       │   └── part2/main.go
 │       ├── input.txt
-│       ├── sample.txt
-│       └── question.md
+│       └── sample.txt
+├── scripts/
+│   └── new_day.sh
+├── go.mod
 └── README.md
 ```
 
-each day contains the input, sample test cases, problem description, and my solutions.
+each day has the input, the sample from the puzzle, and my solutions in both languages.
 
 ## my approach
 
-for 2025, i’m solving everything in python first and then rewriting it in c++. converting between the two helps me fully understand the logic instead of relying on whatever happens to work.
+from 2026, i solve each puzzle in python first, then rewrite it in go. python lets me get the idea down fast; rewriting in go makes me understand the logic properly instead of relying on whatever happens to work, and gets me comfortable writing go the go way.
 
-eventually, i want to solve directly in c++ and port the solution to another language the following year.
+## starting a new day
+
+```
+scripts/new_day.sh 2026 2
+```
+
+this creates the folder with empty python and go starters that just read the input. then paste your input into `input.txt` and the example into `sample.txt`.
 
 ## how to run my solutions
 
-i keep things simple.
-
 ### python
 
-go into the year and day folder, then run the file:
-
 ```
-cd 2025/day1/py
-python3 part1.py
+cd 2026/day1/py
+python3 part1.py           # real input
+python3 part1.py sample    # sample input
 python3 part2.py
 ```
 
-or, if i ever add a combined runner:
+### go
 
 ```
-python3 run.py
-```
-
-### c++
-
-once i start pushing c++ versions:
-
-```
-cd 2025/day1/cpp
-g++ part1.cpp -o part1
-./part1
+cd 2026/day1/go
+go run ./part1             # real input
+go run ./part1 sample      # sample input
+go run ./part2
 ```
 
 ### inputs
 
-every folder has:
+every day folder has:
 
 * `input.txt` → the real puzzle input
-* `sample.txt` → the example from the problem
-* the scripts read from these by default
+* `sample.txt` → the example from the puzzle
 
-so i don’t need to paste stuff every time.
+inputs are not committed (advent of code asks people not to share them), so they're in `.gitignore`.
 
 ## how i work
 
@@ -74,9 +77,8 @@ i try not to depend on ai for the solutions themselves. when i get stuck, i ask 
 
 ## accountability
 
-this repo keeps me honest. it helps me track my daily progress, see how my thinking evolves, and compare my python and c++ solutions side by side.
+this repo keeps me honest. it helps me track my daily progress, see how my thinking evolves, and compare my python and go solutions side by side.
 
 ## license
 
 this project is licensed under the mit license
-
