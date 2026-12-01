@@ -23,7 +23,6 @@ def solve(lines):
     ans = 1
     for i in range(3):
         _, key = heapq.heappop(heap)
-        print(key)
         ans *=  key
     return ans
 

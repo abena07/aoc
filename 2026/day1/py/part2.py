@@ -7,11 +7,6 @@ from config import INPUT_PATH, SAMPLE_PATH
 
 def solve(lines):
     # your code here
-    # convert the input to an array
-    # go through the array and store the input in a dictionary
-    # the dict will hold {number: number of times they appear}
-    # go through the dict and pick the on with the highest value
-    # but i think we can  use a heap
     counts = defaultdict(int)
     nums = [int(line) for line in lines]
     for num in nums:
@@ -22,7 +17,6 @@ def solve(lines):
     ans = 1
     for i in range(3):
         _, key = heapq.heappop(heap)
-        print(key)
         ans *=  key
     return ans
 
