@@ -71,6 +71,20 @@ every day folder has:
 
 inputs are not committed (advent of code asks people not to share them), so they're in `.gitignore`.
 
+## commit messages
+
+```
+<year> day<n> <langs> <parts>
+```
+
+for example:
+
+```
+2026 day2 py pt1
+2026 day2 go pt1
+2026 day2 py go pt1 pt2
+```
+
 ## how i work
 
 i try not to depend on ai for the solutions themselves. when i get stuck, i ask friends on discord. if i use ai, it is to clarify concepts or help me think through something the way an interviewer would.
